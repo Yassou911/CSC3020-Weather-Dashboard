@@ -34,11 +34,12 @@ GitHub Actions runs these tests and builds the Docker image.
 
 ## Final Prototype & Documentation
 
-- [Weather Dashboard (existing deployment)](https://yassou911.github.io/CSC3020-TermProject/)
+- [Weather Dashboard (live prototype)](https://yassou911.github.io/CSC3020-Weather-Dashboard/)
 - [Prototype source](./index.html)
 - [Confluence project space](https://yassou39.atlassian.net/wiki/spaces/OOP)
 - [Final documentation and reflection](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/22085633/Final+Prototype+Documentation)
 - [Jira board](https://yassou39.atlassian.net/jira/software/projects/CT/boards/2)
 - [GitHub Actions](https://github.com/Yassou911/CSC3020-Weather-Dashboard/actions)
+- [Successful Pages deployment](https://github.com/Yassou911/CSC3020-Weather-Dashboard/actions/runs/50256637407)
 
-This repository is the final release of the [original development project](https://github.com/Yassou911/CSC3020-TermProject). Earlier milestone records and tool usage are documented in Confluence. The original deployment will remain available until the new one is verified.
+This repository is the final release of the [original development project](https://github.com/Yassou911/CSC3020-TermProject). Earlier milestone records and tool usage are documented in Confluence. The final release is deployed through GitHub Pages.
