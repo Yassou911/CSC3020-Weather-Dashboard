@@ -40,6 +40,5 @@ GitHub Actions runs these tests and builds the Docker image.
 - [Final documentation and reflection](https://yassou39.atlassian.net/wiki/spaces/OOP/pages/22085633/Final+Prototype+Documentation)
 - [Jira board](https://yassou39.atlassian.net/jira/software/projects/CT/boards/2)
 - [GitHub Actions](https://github.com/Yassou911/CSC3020-Weather-Dashboard/actions)
-- [Technical documentation](./docs/final-milestone.md)
 
 This repository is the final release of the [original development project](https://github.com/Yassou911/CSC3020-TermProject). Earlier milestone records and tool usage are documented in Confluence. The original deployment will remain available until the new one is verified.
