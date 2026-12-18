@@ -42,4 +42,4 @@ GitHub Actions runs these tests and builds the Docker image.
 - [GitHub Actions](https://github.com/Yassou911/CSC3020-Weather-Dashboard/actions)
 - [Successful Pages deployment](https://github.com/Yassou911/CSC3020-Weather-Dashboard/actions/runs/50256637407)
 
-This repository is the final release of the [original development project](https://github.com/Yassou911/CSC3020-TermProject). Earlier milestone records and tool usage are documented in Confluence. The final release is deployed through GitHub Pages.
+
